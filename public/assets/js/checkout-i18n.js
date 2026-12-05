@@ -60,7 +60,7 @@ window.NOVA_I18N_DEFAULTS = {
   ok_ref: 'Referencia',
   ok_product: 'Producto',
   ok_product_price: 'Precio del producto',
-  ok_shipping: 'Env?o',
+  ok_shipping: 'Envío',
   ok_total: 'Total a pagar al recibir',
   ok_method: 'Método de pago',
   ok_cod: 'Contra reembolso',
