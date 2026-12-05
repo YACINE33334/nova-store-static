@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    NOVA — Checkout (pago contra reembolso) es-ES
    Diseño basado en checkout tipo Shopify:
    campos de 46px con etiqueta flotante dentro del campo,
@@ -335,3 +335,7 @@
   .checkout { border-radius: 0; border-left: 0; border-right: 0; }
   .ck-submit, #order-submit { height: 50px; }
 }
+
+
+.ok-row-total { border-top: 1px solid #d8d8d8; margin-top: 4px; padding-top: 12px; font-size: 15px; }
+.ok-row-total span, .ok-row-total strong { color: #1e1e1e; font-weight: 700; }
