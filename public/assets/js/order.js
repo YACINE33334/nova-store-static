@@ -502,17 +502,10 @@
 
         <div class="ok-card">
           <div class="ok-row"><span>${t('ok_product')}</span><strong>${escapeHtml(product.name)} &times; ${order.qty}</strong></div>
-          <div class="ok-row"><span>${t('ok_product_price')}</span><strong>${currency(productTotal)}</strong></div>
+          <div class="ok-row"><span>${t('ok_product_price') || 'Precio del producto'}</span><strong>${currency(productTotal)}</strong></div>
           <div class="ok-row"><span>${t('ok_shipping')}${order && order.province ? ' (' + escapeHtml(order.province) + ')' : ''}</span><strong>${currency(shipping)}</strong></div>
           <div class="ok-row ok-row-total"><span>${t('ok_total')}</span><strong>${currency(grandTotal)}</strong></div>
           <div class="ok-row"><span>${t('ok_method')}</span><strong>${t('ok_cod')}</strong></div>
-        </div>
-
-        <div class="ok-card">
-          <div class="ok-delivery-title">${t('ok_delivery_title')}</div>
-          <div class="ok-row"><span>${t('ok_name')}</span><strong>${escapeHtml(order.name)}</strong></div>
-          <div class="ok-row"><span>${t('ok_phone')}</span><strong dir="ltr">${escapeHtml(order.phone)}</strong></div>
-          <div class="ok-row"><span>${t('ok_address')}</span><strong>${escapeHtml(order.location)}</strong></div>
         </div>
 
         <p class="ok-note">${t('ok_note')}</p>
