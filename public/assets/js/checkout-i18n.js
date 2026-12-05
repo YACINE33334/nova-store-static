@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    NOVA — Checkout form translations (shared)
    The Spanish texts below are the DEFAULT checkout language.
    Admins can override them (to any language) from the product
@@ -59,6 +59,8 @@ window.NOVA_I18N_DEFAULTS = {
   ok_title: '¡Pedido confirmado!',
   ok_ref: 'Referencia',
   ok_product: 'Producto',
+  ok_product_price: 'Precio del producto',
+  ok_shipping: 'Envío',
   ok_total: 'Total a pagar al recibir',
   ok_method: 'Método de pago',
   ok_cod: 'Contra reembolso',
