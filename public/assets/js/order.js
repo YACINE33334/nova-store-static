@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    NOVA — Checkout para el mercado español (pago contra
    reembolso).
 
@@ -480,7 +480,7 @@
         content_ids: [String(product.id)],
         content_name: product.name,
         content_type: 'product',
-        value: Number(order.total) || 0,
+        value: (Number(order.total) || 0) + 4,
         currency: window.NovaPixel.currency,
         num_items: Number(order.qty) || 1,
       });
@@ -491,6 +491,9 @@
         num_items: Number(order.qty) || 1,
       });
     }
+    const shipping = 4;
+    const productTotal = Number(order.total) || 0;
+    const grandTotal = productTotal + shipping;
     $('#order-root').innerHTML = `
       <div class="order-success show">
         <div class="ok-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
@@ -499,7 +502,9 @@
 
         <div class="ok-card">
           <div class="ok-row"><span>${t('ok_product')}</span><strong>${escapeHtml(product.name)} &times; ${order.qty}</strong></div>
-          <div class="ok-row"><span>${t('ok_total')}</span><strong>${currency(order.total)}</strong></div>
+          <div class="ok-row"><span>${t('ok_product_price')}</span><strong>${currency(productTotal)}</strong></div>
+          <div class="ok-row"><span>${t('ok_shipping')}</span><strong>${currency(shipping)}</strong></div>
+          <div class="ok-row ok-row-total"><span>${t('ok_total')}</span><strong>${currency(grandTotal)}</strong></div>
           <div class="ok-row"><span>${t('ok_method')}</span><strong>${t('ok_cod')}</strong></div>
         </div>
 
