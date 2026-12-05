@@ -503,7 +503,7 @@
         <div class="ok-card">
           <div class="ok-row"><span>${t('ok_product')}</span><strong>${escapeHtml(product.name)} &times; ${order.qty}</strong></div>
           <div class="ok-row"><span>${t('ok_product_price')}</span><strong>${currency(productTotal)}</strong></div>
-          <div class="ok-row"><span>${t('ok_shipping')}</span><strong>${currency(shipping)}</strong></div>
+          <div class="ok-row"><span>${t('ok_shipping')}${order && order.province ? ' (' + escapeHtml(order.province) + ')' : ''}</span><strong>${currency(shipping)}</strong></div>
           <div class="ok-row ok-row-total"><span>${t('ok_total')}</span><strong>${currency(grandTotal)}</strong></div>
           <div class="ok-row"><span>${t('ok_method')}</span><strong>${t('ok_cod')}</strong></div>
         </div>
